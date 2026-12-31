@@ -1,7 +1,7 @@
 module mux4 (
   input I0, I1,I2,I3,
   input S0,S1,
-  output reg Y,
+  output reg Y
 );
   always @(*) begin
 
